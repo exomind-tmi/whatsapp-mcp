@@ -26,9 +26,9 @@ concurrency:
 
 jobs:
   release:
-    uses: exomind-tmi/mcp-plugin-kit/.github/workflows/go-release.yml@v0.2.0
+    uses: exomind-tmi/mcp-plugin-kit/.github/workflows/go-release.yml@v0.2.1
     with:
-      kit-ref: v0.2.0
+      kit-ref: v0.2.1
       notices: false
     permissions:
       contents: write # the release and the pin commit
