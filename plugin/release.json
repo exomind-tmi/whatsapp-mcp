@@ -1,13 +1,13 @@
 {
-  "version": "v0.2.0",
+  "version": "v0.2.1",
   "assets": {
     "windows-amd64": {
-      "url": "https://github.com/exomind-tmi/whatsapp-mcp/releases/download/v0.2.0/whatsapp-mcp_v0.2.0_windows_amd64.exe",
-      "sha256": "9857f1c6caf1ff29c794d43f04395f69448c027dd25ed2858eaea2c41f077807"
+      "url": "https://github.com/exomind-tmi/whatsapp-mcp/releases/download/v0.2.1/whatsapp-mcp_v0.2.1_windows_amd64.exe",
+      "sha256": "12c4ed8b2a63acf5c727d55330b5eaa193c271e8aae5633a53223a9381783f28"
     },
     "linux-amd64": {
-      "url": "https://github.com/exomind-tmi/whatsapp-mcp/releases/download/v0.2.0/whatsapp-mcp_v0.2.0_linux_amd64",
-      "sha256": "8d24df6697391701786de39b47cb0d4dda72353af12177c2275056d03a464dab"
+      "url": "https://github.com/exomind-tmi/whatsapp-mcp/releases/download/v0.2.1/whatsapp-mcp_v0.2.1_linux_amd64",
+      "sha256": "256e4973181e83f3014f9de94401a7e4347141007af611bafc7a21bfc6fbbaf3"
     }
   }
 }
