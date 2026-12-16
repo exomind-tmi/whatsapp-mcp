@@ -80,6 +80,7 @@ go test ./...          # tests/launcher needs the kit: MCP_PLUGIN_KIT=../mcp-plu
 ../mcp-plugin-kit/scripts/build.sh        # dist/windows-amd64, dist/linux-amd64
 ../mcp-plugin-kit/scripts/dev-install.sh  # a plugin pinned to a local build, for testing
 ../mcp-plugin-kit/scripts/render.sh       # render the launchers again after changing mcp-plugin.env
+../mcp-plugin-kit/scripts/bundle.sh       # then pack them into plugin/whatsapp.mcpb
 scripts/notices.sh     # regenerate THIRD_PARTY_NOTICES.md after changing go.mod
 ```
 

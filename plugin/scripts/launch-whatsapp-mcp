@@ -1,12 +1,13 @@
 #!/bin/sh
 # whatsapp-mcp launcher for Linux.
 #
-# plugin/.mcp.json runs ${CLAUDE_PLUGIN_ROOT}/scripts/launch-whatsapp-mcp: on
-# Linux that is this file, on Windows the hosts pick launch-whatsapp-mcp.cmd
-# next to it, which runs launch.ps1.
+# The plugin's bundle runs this file through sh on Linux, so it works without
+# the exec bit. On Windows the hosts pick launch-whatsapp-mcp.cmd next to it, which
+# runs launch.ps1. Hosts that do not read bundles run the same path from
+# plugin/.mcp.json.
 #
 # It does what launch.ps1 does: runs the whatsapp-mcp binary pinned in
-# plugin/release.json from <home>/bin/<version>/, downloading it from GitHub
+# ../release.json from <home>/bin/<version>/, downloading it from GitHub
 # Releases on first use and checking its SHA-256. stdout is the MCP channel:
 # nothing but the binary's own output may reach it.
 

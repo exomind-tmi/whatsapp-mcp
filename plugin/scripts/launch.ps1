@@ -1,6 +1,6 @@
 # whatsapp-mcp launcher for Windows (Windows PowerShell 5.1).
 #
-# plugin/.mcp.json runs ${CLAUDE_PLUGIN_ROOT}/scripts/launch-whatsapp-mcp: on
+# The plugin runs scripts/launch-whatsapp-mcp from its bundle or .mcp.json: on
 # Windows the hosts pick launch-whatsapp-mcp.cmd, which runs this script; on
 # Linux the sh launcher launch-whatsapp-mcp next to it does the same.
 #

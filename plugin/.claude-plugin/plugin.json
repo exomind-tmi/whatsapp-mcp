@@ -5,5 +5,6 @@
   "author": { "name": "Exomind Tmi", "url": "https://github.com/exomind-tmi" },
   "homepage": "https://github.com/exomind-tmi/whatsapp-mcp",
   "repository": "https://github.com/exomind-tmi/whatsapp-mcp",
-  "license": "GPL-3.0-only"
+  "license": "GPL-3.0-only",
+  "mcpServers": "./whatsapp.mcpb"
 }

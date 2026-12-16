@@ -18,9 +18,9 @@ jobs:
   # no binaries in git, the text-only plugin, shellcheck and PowerShell of the
   # launchers: the kit's. The notices are this repository's own.
   ci:
-    uses: exomind-tmi/mcp-plugin-kit/.github/workflows/go-ci.yml@v0.1.0
+    uses: exomind-tmi/mcp-plugin-kit/.github/workflows/go-ci.yml@v0.2.0
     with:
-      kit-ref: v0.1.0
+      kit-ref: v0.2.0
       race-packages: ./internal/...
       notices: false
     permissions:
